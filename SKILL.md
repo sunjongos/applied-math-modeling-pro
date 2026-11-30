@@ -1,12 +1,6 @@
 ---
 name: applied-math-modeling-pro
-description: 병원 경영 최적화(병상·대기행렬·손익·보상 설계) 및 의료 바이오 AI(임상 표본수·베이지안 진단·생체 동역학 ODE) 전용 Tier 3 신경-기호(INSA) 수리모델링 스킬. 데이터에서 문제의 본질을 정의하고 기호 정식화, 0-Dependency SQLite 온톨로지 검증 및 Python 결정론적 솔버를 거쳐 실행 가능한 의사결정 솔루션을 도출할 때 사용한다.
-version: 2.0.0
-tier: 3 (Neuro-Symbolic Architecture + 0-Dependency SQLite Fact DB + 3-Layer Immune Gate)
-references:
-  - references/llmwiki_applied_math_ontology.md
-  - references/math_modeling_solver.py
-  - tests/test_applied_math_modeling.py
+description: "병원 경영 최적화(병상·대기행렬·손익·보상 설계) 및 의료 바이오 AI(임상 표본수·베이지안 진단·생체 동역학 ODE) 전용 Tier 3 신경-기호(INSA) 수리모델링 스킬. 데이터에서 문제의 본질을 정의하고 기호 정식화, 0-Dependency SQLite 온톨로지 검증 및 Python 결정론적 솔버를 거쳐 실행 가능한 의사결정 솔루션을 도출할 때 사용한다."
 ---
 
 # Applied Math Modeling Pro (`applied-math-modeling-pro` v2.0.0)
